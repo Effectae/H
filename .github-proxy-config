@@ -1,7 +1,6 @@
 # Improve the network connection from mainland China to GitHub website.
 
 # gh-proxy.org
-# tvv.tw
 
-[url "https://tvv.tw/https://github.com"]
+[url "https://gh-proxy.org/https://github.com"]
 	insteadOf = https://github.com
