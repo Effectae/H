@@ -29,6 +29,8 @@ abbr ca cargo
 
 abbr fei for e in
 
+abbr prx https_proxy='http://localhost:7890'
+
 export RUSTUP_DIST_SERVER="https://rsproxy.cn"
 export RUSTUP_UPDATE_ROOT="https://rsproxy.cn/rustup"
 
