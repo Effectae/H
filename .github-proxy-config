@@ -1,6 +1,8 @@
 # Improve the network connection from mainland China to GitHub website.
 
 # gh-proxy.org
+# fastgit.cc
+# ghproxy.imciel.com
 
-[url "https://gh-proxy.org/https://github.com"]
+[url "https://fastgit.cc/https://github.com"]
 	insteadOf = https://github.com
