@@ -39,6 +39,7 @@ cfm.setup {
         go = { 'gofmt' },
         cpp = { 'clang-format' },
         lua = { 'customized_stylua' },
+        zig = { 'zigfmt' },
         rust = { 'rustfmt' },
         python = { 'black' },
         javascript = { 'deno_fmt' },
