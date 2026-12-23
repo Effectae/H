@@ -6,7 +6,7 @@ function start-sway
     WLR_DRM_DEVICES="/dev/dri/card0" dbus-run-session -- sway
 end
 
-if not set -q "$ANDROID_HOME" 
+if not set -q ANDROID_HOME
     set -x ANDROID_HOME "$HOME/Android"
     if test -d "$ANDROID_HOME"
         set -a PATH "$ANDROID_HOME/cmdline-tools/latest/bin"
