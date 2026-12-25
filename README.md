@@ -7,9 +7,9 @@ My `~`, version-controlled with git.
 - **Dotfiles**: shell, editor, terminal, and tool configs
     - `.bashrc`, `.config/fish` etc.
 
-- **Notes**: programming languages, operating systems, misc.
-
 - **[Retain](./retain)**: generates `.gitignore` from a whitelist.
+
+- **[Kernel_Config](./kconfig)**: kernel config mainly for gentoo-sources in gentoo.
 
 ## How it works
 

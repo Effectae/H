@@ -10,6 +10,7 @@ white_list = {
         (".bash", ["_profile", "rc"]),
         ".cargo/config.toml",
     ],
+    "kernel_conf": ["kconfig/**"],
     "retain": ["retain/**", "README.md"],
 }
 

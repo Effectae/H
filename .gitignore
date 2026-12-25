@@ -15,5 +15,6 @@
 !/.gitconfig
 !/.github-proxy-config
 !/README.md
+!/kconfig/**
 !/retain/**
 # End of Generation
