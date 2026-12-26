@@ -11,6 +11,8 @@ white_list = {
         ".cargo/config.toml",
     ],
     "retain": ["retain/**", "README.md"],
+
+    "native": ["native-prefer/**"],
 }
 
 
