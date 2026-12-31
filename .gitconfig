@@ -1,6 +1,7 @@
 [user]
 	name = Effectae
 	email = effectae@163.com
+	signingkey = B32D72623AA4A5907EA99F44855EF55E5C167F74
 [pull]
 	rebase = true
 
@@ -9,3 +10,8 @@
 	path = ~/.github-proxy-config
 [http]
 	postBuffer = 524288000
+
+[commit]
+	gpgsign = true
+[tag]
+	gpgsign = true
